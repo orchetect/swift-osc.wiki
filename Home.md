@@ -12,7 +12,7 @@ Inline documentation is available on all members of the library.
 
 - Main OSCKit [README](../blob/main/README.md) for getting started and example usage.
 - [Examples](../blob/main/Examples/)
-  - [OSCKitCASExample](../blob/main/Examples/OSCKitCASExample/): Example sending and receiving OSC messages using CocoaAsyncSocket
+  - [OSCKitExample](../blob/main/Examples/OSCKitExample/): Example sending and receiving OSC messages
   - [NetworkFrameworkExample](../blob/main/Examples/NetworkFrameworkExample/): Example sending and receiving OSC messages using Network.framework
 
 ## Troubleshooting
