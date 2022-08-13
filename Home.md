@@ -4,17 +4,18 @@
 
 ## Documentation
 
-Documentation is a work-in-progress and more will be added in future as time allows.
-
 Inline documentation is available on all members of the library.
+
+Formal documentation may be added in future.
 
 ## Examples
 
 - Main OSCKit [README](../blob/main/README.md) for getting started and example usage.
 - [Examples](../blob/main/Examples/)
-  - [OSCKitExample](../blob/main/Examples/OSCKitExample/): Example sending and receiving OSC messages
-  - [NetworkFrameworkExample](../blob/main/Examples/NetworkFrameworkExample/): Example sending and receiving OSC messages using Network.framework
+  - [Basic Example](../blob/main/Examples/OSCKitBasicExample/): Basic sending and receiving OSC messages
+  - [Advanced Example](../blob/main/Examples/OSCKitAdvancedExample/): Example sending and receiving OSC messages
 
 ## Troubleshooting
 
 - Troubleshooting tips will be added here in future.
+- Search the Issue history and Discussion board for more information.
